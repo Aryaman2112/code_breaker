@@ -1,3 +1,4 @@
+
 def choose_difficulty():
     print("\n1. Easy")
     print("2. Medium")
